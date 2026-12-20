@@ -1,0 +1,13 @@
+"habitat","n_grids","ratio","lo","hi"
+"animal_gut",712,1.096,0.875,1.402
+"animal_skin",110,1.7,0.697,4.046
+"freshwater",729,1.5,0.962,2.305
+"human_gut",531,0.667,0.561,0.802
+"marine_planktonic",911,1.256,1.037,1.538
+"marine_sediment",372,NA,NA,NA
+"plant_phyllosphere",114,1.365,0.569,3.216
+"plant_rhizosphere",212,NA,NA,NA
+"soil_agricultural",94,NA,NA,NA
+"soil_natural",516,0.394,0.229,0.651
+"urban_built",74,NA,NA,NA
+"wastewater",211,2.164,1.38,3.471

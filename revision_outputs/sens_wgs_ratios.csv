@@ -1,0 +1,6 @@
+"habitat","n_grids","ratio","lo","hi","note"
+"animal_gut",131,0.771,0.426,1.447,""
+"freshwater",87,0.873,0.453,1.755,""
+"human_gut",71,1.62,0.933,2.754,""
+"marine_planktonic",268,1.282,0.849,1.972,""
+"wastewater",43,1.155,0.467,2.828,""

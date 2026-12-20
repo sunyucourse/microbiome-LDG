@@ -1,0 +1,7 @@
+step,n_samples,note
+MicrobeAtlas companion OTU table (coverage-filtered by database),1039362.0,starting set
+Metadata quality control,1037747.0,"removed 1,615 with invalid/failed metadata fields"
+Recomputed Good's coverage >= 0.90 and n_reads > 0,983270.0,coverage recomputed on mapped reads
+"Valid coordinates (|lat|<=90, |lon|<=180) + no experimental-treatment keywords",585739.0,tier-2 blacklist
+Assignable to >= 1 of 12 habitats,352941.0,"unique samples; 360,868 habitat assignments"
+In 1-deg grid cells with >= 3 samples,,"5,507 grid cells across 12 habitats"

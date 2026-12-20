@@ -1,0 +1,19 @@
+"habitat","mediator","n_grids","lat_before","p_before","lat_after","p_after","med_coef","med_p","vif_max","vif_lat"
+"soil_natural","soil pH (linear + quadratic)",466,0.0174,0.00164,0.0155,0.0056,"+1.982; -0.1565","soil_ph P=0.0386; I(soil_ph^2) P=0.0345",143,1.03
+"soil_natural","soil organic carbon (log)",466,0.0173,0.00165,0.0161,0.00807,"+0.0525","log_soc P=0.618",1.24,1.22
+"soil_natural","climate (BIO1 + log BIO12 + BIO4)",594,0.0171,0.000138,0.0211,0.0308,"+0.007645; +0.1893; +0.02479","bio1 P=0.662; log(bio12) P=0.0276; bio4 P=0.373",5.51,4.83
+"soil_agricultural","soil pH (linear + quadratic)",79,0.0152,0.451,0.0176,0.388,"+2.758; -0.2077","soil_ph P=0.257; I(soil_ph^2) P=0.281",170,1.11
+"soil_agricultural","soil organic carbon (log)",79,0.0152,0.451,0.0209,0.322,"-0.232","log_soc P=0.362",1.19,1.19
+"plant_rhizosphere","soil pH (linear + quadratic)",196,0.0259,0.0314,0.0259,0.0319,"+0.8984; -0.06844","soil_ph P=0.617; I(soil_ph^2) P=0.626",144,1.09
+"plant_rhizosphere","soil organic carbon (log)",195,0.0258,0.0321,0.0289,0.0274,"-0.124","log_soc P=0.546",1.27,1.27
+"plant_rhizosphere","temperature seasonality (BIO4)",223,0.0297,0.00695,-0.00257,0.848,"+0.209","bio4 P=0.000102",1.74,1.74
+"marine_planktonic","sea-surface temperature",1250,-0.00768,7.81e-06,-0.000591,0.913,"+0.01589","sst P=0.165",9.99,9.99
+"marine_planktonic","nitrate (log)",1250,-0.00768,7.81e-06,-0.00667,0.00176,"-0.01995","log_nit P=0.423",1.56,1.56
+"freshwater","climate (BIO1 + log BIO12 + BIO4)",746,-0.019,2.37e-07,-0.0345,8.11e-08,"-0.002056; +0.08977; +0.1135","bio1 P=0.847; log(bio12) P=0.193; bio4 P=1.37e-07",3.66,3.19
+"wastewater","mean temperature (BIO1)",250,-0.0151,0.00491,-0.025,0.0159,"-0.02221","bio1 P=0.26",3.81,3.79
+"human_gut","mean temperature (BIO1)",581,0.00599,0.00235,0.00795,0.0288,"+0.004543","bio1 P=0.521",3.46,3.44
+"animal_gut","mean temperature (BIO1)",802,-0.00275,0.307,-0.00483,0.304,"-0.004823","bio1 P=0.588",3.17,3.17
+"soil_natural","pH x latitude interaction",466,NA,NA,NA,NA,"+0.008933","interaction P=0.122",NA,NA
+"wastewater","development indicators ( dev only )",242,-0.0135,0.0296,-0.0116,0.137,"+0.08777; +0.6534; -0.0333","log_pop1deg P=0.448; log_gdp P=0.0119; sanit_basic P=0.000635",2.25,1.63
+"wastewater","development indicators ( dev + effort/tech )",242,-0.0138,0.0143,-0.0176,0.0131,"+0.261; +0.7101; -0.01393","log_pop1deg P=0.0167; log_gdp P=0.00286; sanit_basic P=0.132",2.29,1.65
+"urban_built","development indicators",81,-0.00984,0.352,-0.015,0.211,"-0.1344; +0.07024; +0.001674","log(pop) P=0.0979; log(gdp_pc) P=0.759; sanit_basic P=0.91",3,1.34

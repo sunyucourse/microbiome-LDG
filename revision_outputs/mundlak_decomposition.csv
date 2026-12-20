@@ -1,0 +1,7 @@
+"habitat","b_within","p_within","b_between","p_between"
+"soil_natural",-0.003,0.0609,0.0024,0.497
+"freshwater",0.0075,0.000301,-0.0144,3.03e-12
+"marine_planktonic",-0.0025,0.000364,-0.0019,0.317
+"human_gut",-3e-04,0.607,0.0048,0.188
+"plant_rhizosphere",0.0071,0.234,0.0113,0.0884
+"wastewater",0.0048,0.00503,-0.0166,0.000385

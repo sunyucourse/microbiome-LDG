@@ -1,0 +1,13 @@
+"habitat","edf","F","p_value"
+"animal_gut",1,0.5,0.477
+"animal_skin",3.92,2.68,0.0229
+"freshwater",2.79,2.59,0.0396
+"human_gut",1,0.62,0.434
+"marine_planktonic",1,0.44,0.507
+"marine_sediment",4.84,2.65,0.0125
+"plant_phyllosphere",1,0.52,0.472
+"plant_rhizosphere",4.5,6.42,4.84e-06
+"soil_agricultural",2.47,1.44,0.296
+"soil_natural",2.55,2.23,0.0746
+"urban_built",1.9,1.25,0.323
+"wastewater",1,0.36,0.552

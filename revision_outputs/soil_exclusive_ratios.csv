@@ -1,0 +1,5 @@
+"set","n_grids","k","ratio10_50","lo","hi","dev_expl"
+"grids_soil_natural_only.csv",604,10,0.39,0.26,0.581,0.041
+"grids_soil_ag_only.csv",96,4,1.003,0.3,3.121,0.073
+"grids_soil_natural_only_restrictedlat.csv",540,10,0.355,0.221,0.556,0.042
+"grids_soil_ag_only_restrictedlat.csv",95,4,0.824,0.247,2.661,0.068
